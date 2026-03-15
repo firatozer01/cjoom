@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Admin & private areas
+Disallow: /admin
+Disallow: /admin/
+Disallow: /hesabim
+Disallow: /hesabim/
+Disallow: /giris
+Disallow: /kayit
+Disallow: /lang/
+Disallow: /bildirimler/
+
+# Sitemap
+Sitemap: http://cjoom.local:8080/sitemap.xml
